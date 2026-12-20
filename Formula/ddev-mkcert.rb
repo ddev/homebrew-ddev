@@ -5,21 +5,21 @@
 class DdevMkcert < Formula
   desc "DDEV's maintained fork of mkcert, for locally-trusted development certificates"
   homepage "https://github.com/ddev/mkcert"
-  version "1.4.6"
+  version "1.4.7"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ddev/mkcert/releases/download/v1.4.6/mkcert-v1.4.6-darwin-amd64"
-      sha256 "26e437272277714d8707e97df86cbfcd577657fda0e40ee65aa06fa57f75e9cd"
+      url "https://github.com/ddev/mkcert/releases/download/v1.4.7/mkcert-v1.4.7-darwin-amd64"
+      sha256 "0b805a2206f5e712346c63a256ccf9018b683bf3de136f9dd42849323c5a8557"
 
       define_method(:install) do
         bin.install Dir["mkcert-*"].first => "mkcert"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ddev/mkcert/releases/download/v1.4.6/mkcert-v1.4.6-darwin-arm64"
-      sha256 "89b49cfac9552cda1c23dc7637401ae0607afba43920372bf4cb689d9b15a94e"
+      url "https://github.com/ddev/mkcert/releases/download/v1.4.7/mkcert-v1.4.7-darwin-arm64"
+      sha256 "2a9d0ab650598e1c5073a7c9c87b3a54f771d20d05b474606b40b3cb38c0ee4d"
 
       define_method(:install) do
         bin.install Dir["mkcert-*"].first => "mkcert"
@@ -29,22 +29,22 @@ class DdevMkcert < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddev/mkcert/releases/download/v1.4.6/mkcert-v1.4.6-linux-amd64"
-      sha256 "88221df5c3b6721a3bed962764a1be95e39ba3615fd556905c8cd4984ad3931a"
+      url "https://github.com/ddev/mkcert/releases/download/v1.4.7/mkcert-v1.4.7-linux-amd64"
+      sha256 "e7622de690775b4a05510b8f05ece3d60b63564996ecf2dde15c228a59e7e970"
       define_method(:install) do
         bin.install Dir["mkcert-*"].first => "mkcert"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/ddev/mkcert/releases/download/v1.4.6/mkcert-v1.4.6-linux-arm"
-      sha256 "4c9bda6c3c5c4fc9052e0f42ba6236b6228de33f6d62360c97300998d7fd07ed"
+      url "https://github.com/ddev/mkcert/releases/download/v1.4.7/mkcert-v1.4.7-linux-arm"
+      sha256 "15e5380ab25bc1fc054a07ab2709455fc250f105a8e7f15ab91e75ee05722094"
       define_method(:install) do
         bin.install Dir["mkcert-*"].first => "mkcert"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddev/mkcert/releases/download/v1.4.6/mkcert-v1.4.6-linux-arm64"
-      sha256 "985a46355647068dc25d1d0197b29ea4e2ee69768bb63d8f7de3df82156806a7"
+      url "https://github.com/ddev/mkcert/releases/download/v1.4.7/mkcert-v1.4.7-linux-arm64"
+      sha256 "74ac5daeeb0b110dc34daed5c1fd4e5e2b9ad7c372d4ac0a31cb73681743baf6"
       define_method(:install) do
         bin.install Dir["mkcert-*"].first => "mkcert"
       end
